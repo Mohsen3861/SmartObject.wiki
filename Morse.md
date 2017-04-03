@@ -1,3 +1,7 @@
+# Intro
+L’alphabet morse ou code morse, est un code permettant de transmettre un texte à l’aide de séries d’impulsions courtes et longues, qu’elles soient produites par des signes, une lumière, un son ou un geste.
+Ici nous traduisons le texte en input vers une led en morse.
+
 # Materiels
 - Arduino
 - Breadboard
