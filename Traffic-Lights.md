@@ -4,7 +4,7 @@
 - 3 leds
 - 3 résistances
 - 4 fils courts
-- 4 fils longs
+- 5 fils longs
 
 # Objectifs
 - Manipuler une Arduino
