@@ -20,4 +20,4 @@ L'électronique analogique est la discipline traitant des systèmes électroniqu
 ![montage2](https://tof.cx/images/2017/04/03/b24a7fbf887e2559f03db503b2c080d6.jpg)
 
 # Difficultés
-Aucune ?!
+Branchement du potentiomètre
