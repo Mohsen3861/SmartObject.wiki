@@ -16,9 +16,9 @@ Un feu de circulation routière est un dispositif permettant la régulation du t
 
 # Réalisation
 ![montage](https://tof.cx/images/2017/04/03/1fec566769b66cfbde41dd057cb02fba.jpg)
-![montage2](https://tof.cx/images/2017/04/03/b24a7fbf887e2559f03db503b2c080d6.jpg)
 
 # Branchement
+![montage2](https://tof.cx/images/2017/04/03/b24a7fbf887e2559f03db503b2c080d6.jpg)
 
 # Difficultés
 Aucune ?!
