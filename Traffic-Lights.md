@@ -8,3 +8,5 @@ Ici nous reproduisons le comportement du feu de circulation.
 
 # Difficulté
 Aucune ?!
+
+![gif](https://github.com/Mohsen3861/SmartObject/blob/master/img/videotogif_2017.04.03_15.28.31.gif?raw=true)
