@@ -11,13 +11,10 @@ Ici nous traduisons le texte en input vers une led en morse.
 - 3 fils longs
 
 # Objectifs
-- Convertir du texte en morse
+- Convertir du texte envoyé en entrée standard par le clavier d'un ordinateur en morse, représenté par des LEDs disposés sur la carte
 
 # Réalisation
 ![gif](https://github.com/Mohsen3861/SmartObject/blob/master/img/morse.gif?raw=true)
-
-# Branchement
-{photo placeholder}
 
 # Difficultés
 Aucune ?!
