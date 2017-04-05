@@ -1,7 +1,7 @@
 # Objectifs 
-Manipuler le matériel
-Compiler et téléverser du code
-Utiliser des leds
+* Manipuler le matériel
+* Compiler et téléverser du code
+* Utiliser des leds
 
 # Ateliers
 1. [Traffic Lights](https://github.com/Mohsen3861/SmartObject/wiki/Traffic-Lights)
