@@ -1,7 +1,7 @@
 # Objectifs 
-Utiliser des boutons
-Gérer le courant, l'électronique
-Introduction aux interruptions
+* Utiliser des boutons
+* Gérer le courant, l'électronique
+* Introduction aux interruptions
 
 # Ateliers
 1. [Millis](https://github.com/Mohsen3861/SmartObject/wiki/Millis)
