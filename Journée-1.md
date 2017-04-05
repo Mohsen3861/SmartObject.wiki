@@ -22,3 +22,5 @@ Environnement de test :
 2. Charger le croquis Blink sur l'IDE (Fichier --> Exemples --> 01.Basics --> Blink)
 3. Téléverser le programme.
 Si la LED de la carte clignote, l'installation est fonctionnelle.
+
+⚠️ Utilisateur MacOS - le programme nucleoFlasherMacOsX peut causer un problème de permission. Pour résoudre ce problème on ajoute un droit d'execution sur l'éxécutable nucleoFlasherMacOsX. Pour ce faire ouvrez un terminal à l'emplacement du fichier, puis saisir la ligne de commande suivante : chmod +x nucleoFlasherMacOsX
