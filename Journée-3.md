@@ -1,7 +1,5 @@
 # Objectifs 
-
+* Utiliser un afficheur 7 segments
 
 # Ateliers
-1. 
-2. 
-3. 
+1. [afficheur 7 segments](https://github.com/Mohsen3861/SmartObject/wiki/Millis)
