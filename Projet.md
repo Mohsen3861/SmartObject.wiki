@@ -1,10 +1,14 @@
 # Serveur
-Usage avec IntelliJ Idea 2016.3.6, Windows 10.
-Pour communiquer avec le serveur, utiliser telnet.
+Pour communiquer avec le serveur, utiliser telnet. Notre environnement de test est ci-dessous.
+* IntelliJ Idea 2016.3.6
+* TelNet
+* Windows 10
 
 # App Android
-Usage avec Android Studio 2.3.0, MacOS Sierra, Android SDK 25
-Compiler les sources et générer un APK pour pouvoir l'utiliser sur votre téléphone.
+Compiler les sources et générer un APK pour pouvoir l'utiliser sur votre téléphone. Notre environnement de test est ci-dessous.
+* Android Studio 2.3.0
+* Android SDK 25
+* MacOS Sierra
 
 # Arduino
 Usage avec Arduino MEGA 2560 et une carte réseau ESP8266
