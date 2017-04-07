@@ -7,3 +7,6 @@ Les ateliers ont débuté semaine 14. Un rendu est attendu fin de semaine sous f
 * [Journée 3](https://github.com/Mohsen3861/SmartObject/wiki/Journ%C3%A9e-3)
 * [Journée 4](https://github.com/Mohsen3861/SmartObject/wiki/Journ%C3%A9e-4)
 * [Journée 5](https://github.com/Mohsen3861/SmartObject/wiki/Journ%C3%A9e-5)
+
+# Projet
+[Projet](https://github.com/Mohsen3861/SmartObject/wiki/Projet)
