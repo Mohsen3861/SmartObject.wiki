@@ -9,4 +9,5 @@ Les ateliers ont débuté semaine 14. Un rendu est attendu fin de semaine sous f
 * [Journée 5](https://github.com/Mohsen3861/SmartObject/wiki/Journ%C3%A9e-5)
 
 # Projet
+Iot-Internet : relier un arduino a une borne Wi-Fi, vérifier l'état du réseau heure par heure en envoyant des pings locaux et externes.
 [Projet](https://github.com/Mohsen3861/SmartObject/wiki/Projet)
