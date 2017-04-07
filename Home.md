@@ -1,9 +1,13 @@
 # Welcome to the SmartObject wiki!
 
+### Objectif du wiki
+Le but est d'effectuer un compte-rendu sur les actions entreprises lors de la semaine 14 - Workshop Objets Communicants.
+
 Chaque projet/atelier est dans son dossier correspondant.
 
-### Répartition des rôles :
-- Mohsen support sur le code, conseil
-- Fabrice rédaction du wiki et app Android
-- Antoine le contrôle qualité de Yannick
-- Yannick met des fils dans des trous
+### Acteurs du projet :
+- Mohsen RAEISI
+- Fabrice KISTNER
+- Antoine SOULIER
+- Yannick NOEL
+
