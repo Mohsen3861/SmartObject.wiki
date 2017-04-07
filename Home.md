@@ -11,3 +11,4 @@ Chaque projet/atelier est dans son dossier correspondant.
 - Antoine SOULIER
 - Yannick NOEL
 
+Pour voir la suite, [c'est ici.](https://github.com/Mohsen3861/SmartObject/wiki/Atelier)
